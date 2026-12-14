@@ -1156,7 +1156,7 @@
     "горка": {
       "name": "горка",
       "created": 1797234299293,
-      "updated": 1797234308490,
+      "updated": 1797234309609,
       "sessionAt": 1797234299293,
       "profile": {
         "balance": 99,
@@ -1234,7 +1234,7 @@
           "received": 0,
           "found": []
         },
-        "activeView": "gifts",
+        "activeView": "top",
         "unlocked": [],
         "activeGame": "slots",
         "cardsChoice": "spades",
@@ -1334,7 +1334,7 @@
       "chests": 0,
       "achievements": 0,
       "rank": "Новичок",
-      "ts": 1797234308490
+      "ts": 1797234309609
     }
   ],
   "tokenDevices": {}
