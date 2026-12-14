@@ -1156,22 +1156,36 @@
     "горка": {
       "name": "горка",
       "created": 1797234299293,
-      "updated": 1797234299293,
+      "updated": 1797234302915,
       "sessionAt": 1797234299293,
       "profile": {
-        "balance": 100,
+        "balance": 99,
         "currentBet": 1,
         "stats": {
-          "spins": 0,
+          "spins": 1,
           "wins": 0,
           "best": 0
         },
-        "history": [],
+        "history": [
+          {
+            "glyph": "slots",
+            "icons": [
+              "lemon",
+              "bell",
+              "cherry"
+            ],
+            "delta": -1
+          }
+        ],
         "streak": 0,
-        "xp": 0,
+        "xp": 2,
         "level": 1,
         "xpToNext": 120,
-        "collection": [],
+        "collection": [
+          "lemon",
+          "bell",
+          "cherry"
+        ],
         "collectionRewardGiven": false,
         "missions": [
           {
@@ -1179,7 +1193,7 @@
             "title": "Сыграй 10 игр",
             "target": 10,
             "reward": 30,
-            "progress": 0,
+            "progress": 1,
             "claimed": false
           },
           {
@@ -1225,9 +1239,9 @@
         "activeGame": "slots",
         "cardsChoice": "spades",
         "soundEnabled": true,
-        "lastActionAt": 0,
-        "actionWindowStart": 0,
-        "actionCount": 0,
+        "lastActionAt": 1797234302915,
+        "actionWindowStart": 1797234302915,
+        "actionCount": 1,
         "createdAt": 1797234299293
       }
     }
@@ -1314,13 +1328,13 @@
     {
       "name": "горка",
       "level": 1,
-      "balance": 100,
-      "games": 0,
+      "balance": 99,
+      "games": 1,
       "gifts": 0,
       "chests": 0,
       "achievements": 0,
       "rank": "Новичок",
-      "ts": 1797234299293
+      "ts": 1797234302915
     }
   ],
   "tokenDevices": {}
